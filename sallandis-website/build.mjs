@@ -106,5 +106,3 @@ ${all.map(([, l]) => `  <url><loc>${site}${l.path}</loc></url>`).join('\n')}
 </urlset>
 `);
 fs.writeFileSync('docs/robots.txt', `User-agent: *\nAllow: /\nSitemap: ${site}/sitemap.xml\n`);
-fs.writeFileSync('docs/CNAME', 'www.sallandis.nl\n');
-fs.writeFileSync('docs/.nojekyll', '');
